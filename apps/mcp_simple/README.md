@@ -16,8 +16,19 @@ To test the server with FastMCP, run the following commands and watch the serial
 
 ```powershell
 python -m pip install -r requirements.txt
-python apps/mcp_simple/mcp_client.py
+python apps/mcp_simple/mcp_client_basic.py
 ```
+
+## Interactive MCP client
+
+From the workspace root with `.venv` activated, install the requirements and run:
+
+```powershell
+python -m pip install -r requirements.txt
+python apps/mcp_simple/mcp_client_ui/main.py
+```
+
+Use the arrow keys and Enter to select a tool. For `led_control`, choose an action; for `delayed_response`, enter an optional message. Other discovered tools accept a JSON object based on their displayed input schema. Select **Exit** or press Ctrl+C to quit. To use another address, add `--url http://<board-ip>:8080/mcp`.
 
 ## Direct Ethernet connection without router
 
